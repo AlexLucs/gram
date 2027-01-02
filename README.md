@@ -16,6 +16,8 @@ Gráfico interativo de candles diários do **GRAM** (antigo **TON**), com dados 
 | `atualizar_gram.py` | Baixa os candles que faltam e regenera os arquivos acima |
 | `.github/workflows/atualizar.yml` | Roda o script todo dia às 01:20 UTC e faz commit se houver dado novo. Também roda quando `index.html` ou o script mudam, para regenerar a versão offline |
 | `.github/dependabot.yml` | Abre um PR mensal quando sair versão nova de alguma action (ex.: `actions/checkout`) |
+| `context.md` | Estado atual do projeto: arquitetura, invariantes, decisões e pendências |
+| `CLAUDE.md` | Regras de trabalho do Claude neste repositório |
 
 ## De onde vêm os dados
 
